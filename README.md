@@ -26,6 +26,6 @@
 增加CPU GAME 電腦觀戰模式，<br>
 其他一切內容未更動。<br>
 
-使用方式：
-請將模組更新bps檔，
-套用至你的原板Baseball (Japan).nes　ＲＯＭ中。
+使用方式：<br>
+請將模組更新bps檔，<br>
+套用至你的原板Baseball (Japan).nes　ＲＯＭ中。<br>
