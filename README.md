@@ -9,7 +9,7 @@
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 115934" src="https://github.com/user-attachments/assets/78401764-fe23-4c9e-bfe2-f041b0c04eb8" />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 120453" src="https://github.com/user-attachments/assets/47b9a47f-d9ec-4778-974c-4a4412b61802" />
 <img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 120712" src="https://github.com/user-attachments/assets/a7ca3feb-42ac-4da9-9cc7-5200ec0a01bf" />
-https://www.youtube.com/watch?v=-0nOiIZwPTM
+
 1.Baseball-TW-2026Ver<br>
 將球隊改成2026台灣職棒六隊，<br>
 增加CPU GAME 電腦觀戰模式，<br>
