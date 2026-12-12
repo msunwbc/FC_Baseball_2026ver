@@ -2,6 +2,10 @@
 ベースボール Baseball<br>
 2026 Version<br>
 <br>
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 115902" src="https://github.com/user-attachments/assets/4f281c15-acf3-4c54-ad85-159a51b464c6" />
+<img width="300" height="240" alt="螢幕擷取畫面 2026-12-12 115921" src="https://github.com/user-attachments/assets/5757bd84-c8cf-46a4-883d-c3786af5f124" />
+
+<br>
 新增兩個模組：<br>
 <br>
 <img width="600" height="480" alt="螢幕擷取畫面 2026-12-12 115934" src="https://github.com/user-attachments/assets/78401764-fe23-4c9e-bfe2-f041b0c04eb8" />
