@@ -28,4 +28,4 @@
 
 使用方式：<br>
 請將模組更新bps檔，<br>
-套用至你的原板Baseball (Japan).nes　ＲＯＭ中。<br>
+套用至你的原版Baseball (Japan).nes　ＲＯＭ中。<br>
